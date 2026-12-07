@@ -21,17 +21,6 @@
 - ⚡ I focus on distributed-system performance, cloud modernization, CI/CD delivery, code review, and mentoring engineering teams.
 - 🤖 I create reusable **AI agent skills** that automate software-engineering workflows, and experiment with patterns for iOS and Unity apps.
 
-## Featured work
-
-| Project | What it explores | Stack |
-| :-- | :-- | :-- |
-| [**agent-skills**](https://github.com/hieu-nv/agent-skills) | Reusable agent skills for pull requests, merge requests, and issue workflows | Shell · AI tooling |
-| [**hexagon-app**](https://github.com/hieu-nv/hexagon-app) | Ports-and-adapters architecture with a framework-independent core | Kotlin · Spring Boot · Gradle |
-| [**hexagon-dotnet-app**](https://github.com/hieu-nv/hexagon-dotnet-app) | Minimal APIs, persistence, external gateways, observability, and testing | C# · ASP.NET Core · EF Core |
-| [**zalloc**](https://github.com/hieu-nv/zalloc) | Benchmarked zero-allocation string parsing with `ReadOnlySpan<char>` | C# · .NET · BenchmarkDotNet |
-| [**Compose**](https://github.com/hieu-nv/Compose) | Left-to-right function composition through a small, expressive API | C# · .NET |
-| [**StreamChamp**](https://github.com/hieu-nv/StreamChamp) | Local and remote media playback on iOS | Swift · SwiftUI · AVFoundation |
-
 ## Toolbox
 
 <p>
@@ -43,18 +32,7 @@
 
 ## GitHub activity
 
-<div align="center">
-
-<p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hieu-nv&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=10b981&amp;fire=06b6d4&amp;currStreakLabel=10b981" alt="GitHub contribution streak" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hieu-nv&amp;layout=compact&amp;langs_count=8&amp;size_weight=0.5&amp;count_weight=0.5&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=10b981&amp;text_color=c9d1d9" alt="Most-used languages across public repositories" height="165" />
-</p>
-
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hieu-nv&amp;bg_color=0d1117&amp;color=10b981&amp;line=06b6d4&amp;point=c9d1d9&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="95%" />
-</p>
-
-</div>
+[![@hieu-nv's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=hieu-nv&theme=0)](https://git-wrapped.com/2026/hieu-nv)
 
 ## Let's build something
 
@@ -63,7 +41,5 @@ I'm interested in collaborating on backend and cloud architecture, distributed s
 <div align="center">
 
 [**Explore my projects**](https://github.com/hieu-nv?tab=repositories) · [**Visit my website**](https://hieunv.vercel.app) · [**Connect on LinkedIn**](https://linkedin.com/in/hieu-nv) · [**Send me an email**](mailto:hieunv@live.com)
-
-![Profile views](https://komarev.com/ghpvc/?username=hieu-nv&color=10b981&style=flat-square&label=Profile+views)
 
 </div>
